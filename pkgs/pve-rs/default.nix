@@ -52,7 +52,9 @@ perl5.pkgs.toPerlModule (
       rm .cargo/config.toml
       # The lockfile carries the git dependencies; importCargoLock fetches them
       # with allowBuiltinFetchGit, so the path-based registry patches are unused.
-      ln -s ${./Cargo.lock} Cargo.lock
+      # A copy, not a symlink: cargo rewrites the lockfile and the store is read-only.
+      cp ${./Cargo.lock} Cargo.lock
+      chmod u+w Cargo.lock
     '';
 
     nativeBuildInputs = [

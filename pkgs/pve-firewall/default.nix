@@ -31,12 +31,12 @@ in
 perl5.pkgs.toPerlModule (
   stdenv.mkDerivation rec {
     pname = "pve-firewall";
-    version = "6.0.5";
+    version = "6.0.9";
 
     src = fetchgit {
       url = "git://git.proxmox.com/git/${pname}.git";
-      rev = "8a1b22c9c40da0112b40c4723edeba1181fb239e";
-      hash = "sha256-kB+Ixnm8jwxxBZvkwd/ttPhW7yIopYfKws2xoZ4byBo=";
+      rev = "8381d964b9f1f546a6df59fe4f9975f8eca148ef";
+      hash = "sha256-SiGH18sisx+RHemgT365L4ApuySMoXgIdBfhuq3h+Xw=";
     };
 
     sourceRoot = "${src.name}/src";

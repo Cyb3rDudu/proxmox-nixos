@@ -104,12 +104,12 @@ in
 
 stdenv.mkDerivation rec {
   pname = "pve-docs";
-  version = "9.2.4";
+  version = "9.3.1";
 
   src = fetchgit {
     url = "git://git.proxmox.com/git/${pname}.git";
-    rev = "eddebdcd67b1435a565d19ddd397943680686ec4";
-    hash = "sha256-V2GKDtFIRLOJOHhiX580pm5Sz04gLmnUlmbAnfMo+Sc=";
+    rev = "fd588bc4d0273d6b1ea387254c6522acac433e11";
+    hash = "sha256-sYbTZs7OEz+wwYBkvwTAHfZ+y6zgzSUHyZNghEASWOU=";
   };
 
   postPatch = ''

@@ -9,12 +9,12 @@
 perl5.pkgs.toPerlModule (
   stdenv.mkDerivation rec {
     pname = "pve-guest-common";
-    version = "6.0.5";
+    version = "6.0.15";
 
     src = fetchgit {
       url = "git://git.proxmox.com/git/${pname}.git";
-      rev = "191c23e385e5dbed1938b2d1d322196831ef9331";
-      hash = "sha256-6ha53cfISILeHn9Oe9yKRG+YA5/oJCqd43kep4rs6Hc=";
+      rev = "17c2695a747051d10641392c3608046046197d13";
+      hash = "sha256-upnieeehOJS5i7wvQHc9Jaxz1d05tSwcT7Gx7CQxqkU=";
     };
 
     sourceRoot = "${src.name}/src";

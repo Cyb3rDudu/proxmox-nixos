@@ -18,12 +18,12 @@ in
 perl5.pkgs.toPerlModule (
   stdenv.mkDerivation rec {
     pname = "pve-container";
-    version = "6.1.13";
+    version = "6.1.28";
 
     src = fetchgit {
       url = "git://git.proxmox.com/git/${pname}.git";
-      rev = "c8132559faedb76a56498d411bf3e024c1ff07e7";
-      hash = "sha256-hYKInUR414O6tMjfboiH9iGelZA/zmjzwf94k8rvBus=";
+      rev = "ae86a25d9f58daa0f2fa316d134d88f66f804d0d";
+      hash = "sha256-P8GPVKlW8+TNspsItoguRJYMDgN3rt8cGCbvmAYNCAU=";
     };
 
     sourceRoot = "${src.name}/src";

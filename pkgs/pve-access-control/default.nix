@@ -20,12 +20,12 @@ in
 perl5.pkgs.toPerlModule (
   stdenv.mkDerivation rec {
     pname = "pve-access-control";
-    version = "9.1.1";
+    version = "9.2.3";
 
     src = fetchgit {
       url = "git://git.proxmox.com/git/${pname}.git";
-      rev = "5ccd07d9302562b73374d331b63d25b04b86766c";
-      hash = "sha256-r3k/eReQm4zqdLV3V00l9hrhz0xj0Qi4OOxrHj/f0vI=";
+      rev = "7596eb2310938e19cb64b61e1d0544f5eaeab264";
+      hash = "sha256-B5qATv+9s7aTLOix21GGZHc3emd9Py4u6FfKmcksGSg=";
     };
 
     sourceRoot = "${src.name}/src";

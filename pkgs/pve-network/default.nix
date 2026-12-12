@@ -32,12 +32,12 @@ in
 perl5.pkgs.toPerlModule (
   stdenv.mkDerivation rec {
     pname = "pve-network";
-    version = "1.6.7";
+    version = "1.6.15";
 
     src = fetchgit {
       url = "git://git.proxmox.com/git/${pname}.git";
-      rev = "7c6c5d8f53292c311aa07cbdb8e7f59f50af38f5";
-      hash = "sha256-Tn7qvsLdEWp43xdZ0qd2sHBhXbrpTiP8PtPOXMg13RA=";
+      rev = "024540f0a61c90d4a39045c1ebbb3e5883a30e84";
+      hash = "sha256-okyE+ZO0+RAx37MdeGeQWmNQe6dVnT7AuTMCvugW9Yk=";
     };
 
     sourceRoot = "${src.name}/src/PVE";

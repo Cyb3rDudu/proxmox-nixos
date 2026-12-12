@@ -66,12 +66,12 @@ in
 perl5.pkgs.toPerlModule (
   stdenv.mkDerivation rec {
     pname = "pve-manager";
-    version = "9.2.10";
+    version = "9.3.1";
 
     src = fetchgit {
       url = "git://git.proxmox.com/git/${pname}.git";
-      rev = "43df2e01f27a1a19e4a3671007554f934432d0a4";
-      hash = "sha256-lzYCkxswqOBGx2lg9gL9IDD4ICUpEQJ9N1uDu4+wve4=";
+      rev = "4cbab754a7da645d3da52ceb5f5276f03d38a126";
+      hash = "sha256-h3JGN8/cD/zVcb4//PBvZJt2gozIVAfdRn1U7f+Jpz0=";
     };
 
     patches = [

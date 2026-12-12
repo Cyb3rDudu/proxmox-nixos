@@ -13,12 +13,12 @@ in
 perl5.pkgs.toPerlModule (
   stdenv.mkDerivation rec {
     pname = "pve-apiclient";
-    version = "3.4.2";
+    version = "3.4.3";
 
     src = fetchgit {
       url = "git://git.proxmox.com/git/${pname}.git";
-      rev = "a56152820da7d97b2c2b1f9dc56d4775db50ec20";
-      hash = "sha256-sJr1x1/UlP0N986tOZ1NJSSXU526Rn3jwAv6p5B5Tw4=";
+      rev = "c202fe1b9dcdd68b7f1701118d1294f8db69c010";
+      hash = "sha256-hhAR5WI9lEh23muCgCHaygp/64uO/MnNbTLW4nTW6kM=";
     };
 
     sourceRoot = "${src.name}/src";

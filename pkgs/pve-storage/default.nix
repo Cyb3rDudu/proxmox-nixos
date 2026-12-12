@@ -53,12 +53,12 @@ in
 perl5.pkgs.toPerlModule (
   stdenv.mkDerivation rec {
     pname = "pve-storage";
-    version = "9.1.8";
+    version = "9.1.26";
 
     src = fetchgit {
       url = "git://git.proxmox.com/git/${pname}.git";
-      rev = "cd5c90ccd9ffd14a9578f58bbf528e78120f8bf2";
-      hash = "sha256-VQfd142VFJfdf8dB7VTcN0HQ7i+MHEVSJUMHhPOGYHo=";
+      rev = "3ac027fd9fcd8fdfe6bb3acb1e4b58e8cd1cfde8";
+      hash = "sha256-Vwjpx+Arfoe2bVKGC88a4noG4Eg99HjsJp3BEkvc5Qc=";
     };
 
     sourceRoot = "${src.name}/src";

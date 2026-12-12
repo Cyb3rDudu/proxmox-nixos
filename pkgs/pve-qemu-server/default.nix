@@ -70,12 +70,12 @@ in
 perl5.pkgs.toPerlModule (
   stdenv.mkDerivation rec {
     pname = "pve-qemu-server";
-    version = "9.2.5";
+    version = "9.2.24";
 
     src = fetchgit {
       url = "git://git.proxmox.com/git/qemu-server.git";
-      rev = "0f5055d88e1458117d7f716265285d28978a9d1d";
-      hash = "sha256-AyTLGJQvyxHN7oAcUO3dr8FNtM2aenZEQXtWXeZ2C8E=";
+      rev = "2f13e34784c5e0fee0df5d7e9669e732f57ef359";
+      hash = "sha256-uKgu2WcZOrtCzagOab6dCp9W3UF4mnuh4rBkKOBCY2g=";
     };
 
     sourceRoot = "${src.name}/src";

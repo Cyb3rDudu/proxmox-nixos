@@ -34,6 +34,21 @@ perl5.pkgs.toPerlModule (
       hash = "sha256-TjzKWxKqCWDc8e9NCTftAv9cxykb3q217bwnJVt4++A=";
     };
 
+    # proxmox-frr include_str!s its templates from the Debian install path
+    # /usr/share/proxmox-frr/templates/. Take them from the repository the crate
+    # comes from and point the vendored copy at them.
+    frrTemplates = fetchgit {
+      url = "git://git.proxmox.com/git/proxmox-ve-rs.git";
+      rev = "cad035e874f144e729c5e8e48d443c6bed2e0ce2";
+      hash = "sha256-mZWEJFNBAgkho6Cn7R5IihtlIcdYmvfQvHhzXAZEHY4=";
+    };
+
+    preBuild = ''
+      for f in /build/cargo-vendor-dir/proxmox-frr-*/src/ser/serializer.rs; do
+        sed -i "s|/usr/share/proxmox-frr/templates/|${frrTemplates}/proxmox-frr-templates/templates/|g" "$f"
+      done
+    '';
+
     cargoDeps = rustPlatform.importCargoLock {
       lockFile = ./Cargo.lock;
       allowBuiltinFetchGit = true;

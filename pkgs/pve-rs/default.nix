@@ -26,12 +26,12 @@ in
 perl5.pkgs.toPerlModule (
   stdenv.mkDerivation rec {
     pname = "pve-rs";
-    version = "0.15.3";
+    version = "0.16.8";
 
     src = fetchgit {
       url = "git://git.proxmox.com/git/proxmox-perl-rs.git";
-      rev = "c6b798f72a7e9f1063d75b144835d63781006ef4";
-      hash = "sha256-wvCD56HkdpvjJqQ3UlnggUF30yMfhPPM3AALC3ojrAg=";
+      rev = "0b9b853ef8cd6eda99a6dc57fffc5d98fa09269d";
+      hash = "sha256-TjzKWxKqCWDc8e9NCTftAv9cxykb3q217bwnJVt4++A=";
     };
 
     cargoDeps = rustPlatform.importCargoLock {
@@ -50,7 +50,8 @@ perl5.pkgs.toPerlModule (
       done
       cd pve-rs
       rm .cargo/config.toml
-      cat ${registry}/cargo-patches.toml >> Cargo.toml
+      # The lockfile carries the git dependencies; importCargoLock fetches them
+      # with allowBuiltinFetchGit, so the path-based registry patches are unused.
       ln -s ${./Cargo.lock} Cargo.lock
     '';
 
